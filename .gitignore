@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+fragmentflow.db
+*.db
+
+# Internal strategy docs — not for public repo
+projectbrief.md
+cfp-abstract-recon-village.md
